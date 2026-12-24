@@ -11,6 +11,6 @@ Entry: one square image (`entry.png`, 1024x1024) — a fluffy orange tabby sits 
 - Run: `python3 main.py` (writes `entry.png` to `$MAKEFUN_OUTPUT_DIR`, or `/output` if unset).
 - Competition: `u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22`
 - Deadline: 2026-12-25 22:45 CST · $2.02 / 10 places
-- Status: built locally only; not submitted.
+- Status: tested 2026-12-24, main.py validates the 1024x1024 PNG and copies it byte-identically.
 
 Referral code: jp78xf82
